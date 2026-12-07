@@ -1,6 +1,7 @@
 package chapter03.switchexamples.practices;
 
 /*
+ * Guard Clause (= when )
  * GUARDED PATTERNS WITH "when"
  *
  * "case Integer i when i > 0" matches only if BOTH are true:
